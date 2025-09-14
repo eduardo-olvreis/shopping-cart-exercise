@@ -1,0 +1,59 @@
+/* Container do carrinho */
+.carrinho{
+    border-left: 2px black solid;
+    height: 100%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Lista dos itens no carrinho */
+.carrinho ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Cada item no carrinho */
+.itemCarrinho{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.itemCarrinho img{
+    width: 40px;
+    height: 40px;
+}
+.informacoesItem{
+    display: flex;
+    flex-direction: column;
+}
+.containerIcones{
+    position: absolute;
+    right: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background-color: white;
+    gap: 2px;
+}
+.containerIcones > *{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background-color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all ease-in-out 0.3s;
+}
+
+.adicionar:hover{
+    color: green;
+}
+.remover:hover{
+    color: rgb(255, 0, 0);
+}
